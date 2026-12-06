@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ki",
+    "dir": ".",
+    "title": "KI-Update zum Mitnehmen",
+    "description": "Zweimal pro Woche die wichtigsten KI-News in rund zehn Minuten, locker erzählt. Automatisch recherchiert und geschrieben von Claude.",
+    "category": "Technology",
+    "tag_prefix": "folge-",
+    "file_prefix": "ki-update-",
+    "fallback_title": "KI-Update vom {date}",
+    "voices": ["de-DE-FlorianMultilingualNeural", "de-DE-ConradNeural", "de-DE-KillianNeural"],
+    "rate": "+4%"
+  },
+  {
+    "id": "tech-de",
+    "dir": "tech-de",
+    "title": "Tech-Radar Deutschland",
+    "description": "Zweimal pro Woche die wichtigsten Tech-News aus Deutschland in rund zehn Minuten, locker erzählt: Digitalisierung, Startups, Netze, Chips, Datenschutz und was das für dich bedeutet. Automatisch recherchiert und geschrieben von Claude.",
+    "category": "Technology",
+    "tag_prefix": "tech-",
+    "file_prefix": "tech-radar-",
+    "fallback_title": "Tech-Radar vom {date}",
+    "voices": ["de-DE-SeraphinaMultilingualNeural", "de-DE-KatjaNeural", "de-DE-AmalaNeural"],
+    "rate": "+3%"
+  }
+]
