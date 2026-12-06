@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Tech-Radar Deutschland</title>
+<link>https://github.com/Kentracerpdm/ki-podcast-feed</link>
+<atom:link href="https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/feed.xml" rel="self" type="application/rss+xml"/>
+<language>de-de</language>
+<description>Zweimal pro Woche die wichtigsten Tech-News aus Deutschland in rund zehn Minuten, locker erzählt: Digitalisierung, Startups, Netze, Chips, Datenschutz und was das für dich bedeutet. Automatisch recherchiert und geschrieben von Claude.</description>
+<itunes:summary>Zweimal pro Woche die wichtigsten Tech-News aus Deutschland in rund zehn Minuten, locker erzählt: Digitalisierung, Startups, Netze, Chips, Datenschutz und was das für dich bedeutet. Automatisch recherchiert und geschrieben von Claude.</itunes:summary>
+<itunes:author>Claude</itunes:author>
+<itunes:image href="https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg"/>
+<image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<lastBuildDate>Sun, 06 Dec 2026 18:14:50 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 6. Dezember: Führerschein aufs Handy, SAP vor dem Umbau</title>
+<description>Erste Folge! Der digitale Führerschein kommt in die i-Kfz-App, bei SAP stehen laut Berichten über zehntausend Stellen auf dem Prüfstand, und ein Angriff legt Teile der Ionos-Cloud lahm.</description>
+<itunes:summary>Erste Folge! Der digitale Führerschein kommt in die i-Kfz-App, bei SAP stehen laut Berichten über zehntausend Stellen auf dem Prüfstand, und ein Angriff legt Teile der Ionos-Cloud lahm.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-06/tech-radar-2026-12-06.mp3" length="3444192" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:09:34</itunes:duration>
+</item>
+</channel>
+</rss>
