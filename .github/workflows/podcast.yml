@@ -1,0 +1,40 @@
+name: Podcast-Folge vertonen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "episodes/**"
+      - "tools/**"
+      - ".github/workflows/podcast.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podcast
+  cancel-in-progress: false
+
+jobs:
+  vertonen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Werkzeuge installieren
+        run: pip install edge-tts mutagen gTTS
+      - name: Neue Folgen vertonen und Feed schreiben
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/build_episodes.py
+      - name: Feed speichern
+        run: |
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+          git add feed.xml episodes.json
+          git diff --cached --quiet || git commit -m "Feed aktualisiert"
+          git pull --rebase origin main
+          git push
