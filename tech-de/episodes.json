@@ -7,5 +7,14 @@
     "bytes": 3444192,
     "seconds": 574,
     "guid": "tech-2026-12-06"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Tech-Radar vom 8. Dezember: Telekom-Glasfaser im Rekordtempo, Software haftet ab morgen",
+    "description": "Die Telekom baut Glasfaser so schnell wie nie, aber kaum jemand bucht; ab dem 9. Dezember haften Hersteller auch für fehlerhafte Software; und eine KI findet 5000 mögliche Schwachstellen in der Fritzbox.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-08/tech-radar-2026-12-08.mp3",
+    "bytes": 4035312,
+    "seconds": 672,
+    "guid": "tech-2026-12-08"
   }
 ]

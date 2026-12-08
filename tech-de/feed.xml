@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Sun, 06 Dec 2026 18:14:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:49:15 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 8. Dezember: Telekom-Glasfaser im Rekordtempo, Software haftet ab morgen</title>
+<description>Die Telekom baut Glasfaser so schnell wie nie, aber kaum jemand bucht; ab dem 9. Dezember haften Hersteller auch für fehlerhafte Software; und eine KI findet 5000 mögliche Schwachstellen in der Fritzbox.</description>
+<itunes:summary>Die Telekom baut Glasfaser so schnell wie nie, aber kaum jemand bucht; ab dem 9. Dezember haften Hersteller auch für fehlerhafte Software; und eine KI findet 5000 mögliche Schwachstellen in der Fritzbox.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-08/tech-radar-2026-12-08.mp3" length="4035312" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:12</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 6. Dezember: Führerschein aufs Handy, SAP vor dem Umbau</title>
 <description>Erste Folge! Der digitale Führerschein kommt in die i-Kfz-App, bei SAP stehen laut Berichten über zehntausend Stellen auf dem Prüfstand, und ein Angriff legt Teile der Ionos-Cloud lahm.</description>
