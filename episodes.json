@@ -7,5 +7,14 @@
     "bytes": 2979360,
     "seconds": 496,
     "guid": "folge-2026-12-06"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "KI-Update vom 10. Dezember: Verschlüsselung, Sicherheitsgesetze und ein neuer Zwergplanet",
+    "description": "Anthropic verbietet Krypto-Angriffe mit Claude, Microsoft fordert ein KI-Sicherheitsgesetz, Metas Agent Muse startet in Deutschland – und eine KI findet einen Zwergplaneten-Kandidaten.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-10/ki-update-2026-12-10.mp3",
+    "bytes": 3394512,
+    "seconds": 565,
+    "guid": "folge-2026-12-10"
   }
 ]

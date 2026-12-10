@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/cover.jpg</url><title>KI-Update zum Mitnehmen</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Tue, 08 Dec 2026 04:47:57 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 04:54:01 +0000</lastBuildDate>
+<item>
+<title>KI-Update vom 10. Dezember: Verschlüsselung, Sicherheitsgesetze und ein neuer Zwergplanet</title>
+<description>Anthropic verbietet Krypto-Angriffe mit Claude, Microsoft fordert ein KI-Sicherheitsgesetz, Metas Agent Muse startet in Deutschland – und eine KI findet einen Zwergplaneten-Kandidaten.</description>
+<itunes:summary>Anthropic verbietet Krypto-Angriffe mit Claude, Microsoft fordert ein KI-Sicherheitsgesetz, Metas Agent Muse startet in Deutschland – und eine KI findet einen Zwergplaneten-Kandidaten.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-10/ki-update-2026-12-10.mp3" length="3394512" type="audio/mpeg"/>
+<guid isPermaLink="false">folge-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:09:25</itunes:duration>
+</item>
 <item>
 <title>KI-Update vom 6. Dezember: KI knackt an der Verschlüsselung</title>
 <description>Erste Folge! KI-Modelle finden Schwachstellen in der Internet-Verschlüsselung, Anthropic tritt auf die Bremse, und ChatGPT-Agenten starten in Deutschland.</description>
