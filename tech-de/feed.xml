@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Thu, 10 Dec 2026 04:54:01 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 04:53:09 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 11. Dezember: Führerschein-Start steht, Sammelklage gegen 1&amp;1</title>
+<description>Der digitale Führerschein startet am 16. Dezember, Verbraucherschützer ziehen mit einer Sammelklage gegen 1&amp;1 vor Gericht, und eine dringende Sicherheitswarnung lässt die Stadt Halle Teile ihrer Webseiten abschalten.</description>
+<itunes:summary>Der digitale Führerschein startet am 16. Dezember, Verbraucherschützer ziehen mit einer Sammelklage gegen 1&amp;1 vor Gericht, und eine dringende Sicherheitswarnung lässt die Stadt Halle Teile ihrer Webseiten abschalten.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-11/tech-radar-2026-12-11.mp3" length="4063824" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:17</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 8. Dezember: Telekom-Glasfaser im Rekordtempo, Software haftet ab morgen</title>
 <description>Die Telekom baut Glasfaser so schnell wie nie, aber kaum jemand bucht; ab dem 9. Dezember haften Hersteller auch für fehlerhafte Software; und eine KI findet 5000 mögliche Schwachstellen in der Fritzbox.</description>
