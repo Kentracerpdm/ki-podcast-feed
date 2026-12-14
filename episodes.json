@@ -16,5 +16,14 @@
     "bytes": 3394512,
     "seconds": 565,
     "guid": "folge-2026-12-10"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "KI-Update vom 14. Dezember: OpenAI legt mit GPT-6.3 Astra nach",
+    "description": "OpenAI bringt GPT-6.3 Astra mit Ton und Video, Anthropic schätzt die Risiken seines neuen Modells höher ein, und in Deutschland sollen Behörden bald vollautomatisch per KI Bescheide verschicken dürfen.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-14/ki-update-2026-12-14.mp3",
+    "bytes": 3410352,
+    "seconds": 568,
+    "guid": "folge-2026-12-14"
   }
 ]
