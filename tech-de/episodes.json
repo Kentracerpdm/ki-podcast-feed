@@ -25,5 +25,14 @@
     "bytes": 4063824,
     "seconds": 677,
     "guid": "tech-2026-12-11"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Tech-Radar vom 15. Dezember: Telekom übersetzt Telefonate live, Kassenbon wird digital",
+    "description": "Die Telekom schaltet einen Dolmetscher mit künstlicher Intelligenz direkt ins Handynetz, der Bundestag macht ab 2028 Schluss mit der Papierbon-Pflicht, und bei Ryanair, Jet2 und Wizz Air sind Kundendaten abgeflossen.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-15/tech-radar-2026-12-15.mp3",
+    "bytes": 4269312,
+    "seconds": 711,
+    "guid": "tech-2026-12-15"
   }
 ]
