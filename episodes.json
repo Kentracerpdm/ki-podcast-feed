@@ -25,5 +25,14 @@
     "bytes": 3410352,
     "seconds": 568,
     "guid": "folge-2026-12-14"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "KI-Update vom 17. Dezember: KI räumt in der Mathematik ab",
+    "description": "OpenAI meldet Beweise für berühmte Mathe-Rätsel, Trump und Xi reden über KI-Leitplanken und Chips, und bei Anthropic arbeiten inzwischen mehr KI-Agenten als Menschen.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-17/ki-update-2026-12-17.mp3",
+    "bytes": 3733920,
+    "seconds": 622,
+    "guid": "folge-2026-12-17"
   }
 ]
