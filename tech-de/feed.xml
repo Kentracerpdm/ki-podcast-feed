@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Thu, 17 Dec 2026 04:59:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:52:50 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 18. Dezember: Holpriger Start für den digitalen Führerschein</title>
+<description>Der digitale Führerschein startet mit Störungen in der i-Kfz-App, der Bundesgerichtshof schickt den Streit um Fotos für das Training künstlicher Intelligenz zum Europäischen Gerichtshof, und der Bundestag beschließt schnellere Regeln für den Glasfaserausbau.</description>
+<itunes:summary>Der digitale Führerschein startet mit Störungen in der i-Kfz-App, der Bundesgerichtshof schickt den Streit um Fotos für das Training künstlicher Intelligenz zum Europäischen Gerichtshof, und der Bundestag beschließt schnellere Regeln für den Glasfaserausbau.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-18/tech-radar-2026-12-18.mp3" length="4260528" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:50</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 15. Dezember: Telekom übersetzt Telefonate live, Kassenbon wird digital</title>
 <description>Die Telekom schaltet einen Dolmetscher mit künstlicher Intelligenz direkt ins Handynetz, der Bundestag macht ab 2028 Schluss mit der Papierbon-Pflicht, und bei Ryanair, Jet2 und Wizz Air sind Kundendaten abgeflossen.</description>
