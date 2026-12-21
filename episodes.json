@@ -34,5 +34,14 @@
     "bytes": 3733920,
     "seconds": 622,
     "guid": "folge-2026-12-17"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "KI-Update vom 21. Dezember: Anthropic sperrt Claude für KI-Forscher",
+    "description": "Anthropic will seinem nächsten Opus-Modell die Hilfe beim Bau neuer KI verbieten, der US-Senat stimmt für strengere Chip-Regeln, und ChatGPT schaut jetzt live durch deine Handykamera.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-21/ki-update-2026-12-21.mp3",
+    "bytes": 3672000,
+    "seconds": 612,
+    "guid": "folge-2026-12-21"
   }
 ]
