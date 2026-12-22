@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Mon, 21 Dec 2026 05:09:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:11:43 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 22. Dezember: Internetanbieter müssen IP-Adressen speichern</title>
+<description>Der Bundestag beschließt die dreimonatige Speicherung von IP-Adressen, der Bundesrat winkt die Geheimdienstreform und das Ende der Papierbon-Pflicht durch, und ein Unternehmen aus den Emiraten soll ein riesiges Rechenzentrum bei Berlin planen.</description>
+<itunes:summary>Der Bundestag beschließt die dreimonatige Speicherung von IP-Adressen, der Bundesrat winkt die Geheimdienstreform und das Ende der Papierbon-Pflicht durch, und ein Unternehmen aus den Emiraten soll ein riesiges Rechenzentrum bei Berlin planen.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-22/tech-radar-2026-12-22.mp3" length="4196304" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:39</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 18. Dezember: Holpriger Start für den digitalen Führerschein</title>
 <description>Der digitale Führerschein startet mit Störungen in der i-Kfz-App, der Bundesgerichtshof schickt den Streit um Fotos für das Training künstlicher Intelligenz zum Europäischen Gerichtshof, und der Bundestag beschließt schnellere Regeln für den Glasfaserausbau.</description>

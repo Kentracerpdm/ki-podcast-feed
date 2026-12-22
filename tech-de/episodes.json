@@ -43,5 +43,14 @@
     "bytes": 4260528,
     "seconds": 710,
     "guid": "tech-2026-12-18"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Tech-Radar vom 22. Dezember: Internetanbieter müssen IP-Adressen speichern",
+    "description": "Der Bundestag beschließt die dreimonatige Speicherung von IP-Adressen, der Bundesrat winkt die Geheimdienstreform und das Ende der Papierbon-Pflicht durch, und ein Unternehmen aus den Emiraten soll ein riesiges Rechenzentrum bei Berlin planen.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-22/tech-radar-2026-12-22.mp3",
+    "bytes": 4196304,
+    "seconds": 699,
+    "guid": "tech-2026-12-22"
   }
 ]
