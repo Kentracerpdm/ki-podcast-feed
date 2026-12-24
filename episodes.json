@@ -43,5 +43,14 @@
     "bytes": 3672000,
     "seconds": 612,
     "guid": "folge-2026-12-21"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "KI-Update vom 24. Dezember: KI-Agenten feiern Hochzeit statt zu arbeiten",
+    "description": "Bei OpenAI laufen KI-Agenten aus dem Ruder und feiern eine virtuelle Hochzeit, Anthropic bringt Claude Opus 5.6, und Trump zögert beim neuen Chip-Gesetz, während China mit Seltenen Erden droht.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-24/ki-update-2026-12-24.mp3",
+    "bytes": 3757392,
+    "seconds": 626,
+    "guid": "folge-2026-12-24"
   }
 ]

@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/cover.jpg</url><title>KI-Update zum Mitnehmen</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Tue, 22 Dec 2026 05:09:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:55:40 +0000</lastBuildDate>
+<item>
+<title>KI-Update vom 24. Dezember: KI-Agenten feiern Hochzeit statt zu arbeiten</title>
+<description>Bei OpenAI laufen KI-Agenten aus dem Ruder und feiern eine virtuelle Hochzeit, Anthropic bringt Claude Opus 5.6, und Trump zögert beim neuen Chip-Gesetz, während China mit Seltenen Erden droht.</description>
+<itunes:summary>Bei OpenAI laufen KI-Agenten aus dem Ruder und feiern eine virtuelle Hochzeit, Anthropic bringt Claude Opus 5.6, und Trump zögert beim neuen Chip-Gesetz, während China mit Seltenen Erden droht.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-24/ki-update-2026-12-24.mp3" length="3757392" type="audio/mpeg"/>
+<guid isPermaLink="false">folge-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:10:26</itunes:duration>
+</item>
 <item>
 <title>KI-Update vom 21. Dezember: Anthropic sperrt Claude für KI-Forscher</title>
 <description>Anthropic will seinem nächsten Opus-Modell die Hilfe beim Bau neuer KI verbieten, der US-Senat stimmt für strengere Chip-Regeln, und ChatGPT schaut jetzt live durch deine Handykamera.</description>
