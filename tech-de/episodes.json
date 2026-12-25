@@ -52,5 +52,14 @@
     "bytes": 4196304,
     "seconds": 699,
     "guid": "tech-2026-12-22"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Tech-Radar vom 25. Dezember: Die digitale Brieftasche startet mit Vorbehalt",
+    "description": "Die staatliche Wallet-App d-you startet am zweiten Januar mit Auflagen vom Bundesamt für Sicherheit in der Informationstechnik, der Münchner Drohnenhersteller Quantum Systems ist jetzt elf Milliarden Dollar wert, und ab Neujahr kannst du dich überall in Deutschland online ummelden.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-25/tech-radar-2026-12-25.mp3",
+    "bytes": 4204080,
+    "seconds": 700,
+    "guid": "tech-2026-12-25"
   }
 ]

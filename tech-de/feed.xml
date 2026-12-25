@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Thu, 24 Dec 2026 04:55:40 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:49:10 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 25. Dezember: Die digitale Brieftasche startet mit Vorbehalt</title>
+<description>Die staatliche Wallet-App d-you startet am zweiten Januar mit Auflagen vom Bundesamt für Sicherheit in der Informationstechnik, der Münchner Drohnenhersteller Quantum Systems ist jetzt elf Milliarden Dollar wert, und ab Neujahr kannst du dich überall in Deutschland online ummelden.</description>
+<itunes:summary>Die staatliche Wallet-App d-you startet am zweiten Januar mit Auflagen vom Bundesamt für Sicherheit in der Informationstechnik, der Münchner Drohnenhersteller Quantum Systems ist jetzt elf Milliarden Dollar wert, und ab Neujahr kannst du dich überall in Deutschland online ummelden.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-25/tech-radar-2026-12-25.mp3" length="4204080" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:40</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 22. Dezember: Internetanbieter müssen IP-Adressen speichern</title>
 <description>Der Bundestag beschließt die dreimonatige Speicherung von IP-Adressen, der Bundesrat winkt die Geheimdienstreform und das Ende der Papierbon-Pflicht durch, und ein Unternehmen aus den Emiraten soll ein riesiges Rechenzentrum bei Berlin planen.</description>
