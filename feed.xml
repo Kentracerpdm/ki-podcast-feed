@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/cover.jpg</url><title>KI-Update zum Mitnehmen</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Fri, 25 Dec 2026 04:47:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:55:42 +0000</lastBuildDate>
+<item>
+<title>KI-Update vom 28. Dezember: Trump lässt das Chip-Gesetz durch</title>
+<description>Trump lässt das strengere Chip-Gesetz ohne Unterschrift in Kraft treten, OpenAI legt seinen Bericht zur Agenten-Hochzeit vor, und eine Studie zeigt, dass Chatbots bei Gesundheitsfragen schnell einknicken.</description>
+<itunes:summary>Trump lässt das strengere Chip-Gesetz ohne Unterschrift in Kraft treten, OpenAI legt seinen Bericht zur Agenten-Hochzeit vor, und eine Studie zeigt, dass Chatbots bei Gesundheitsfragen schnell einknicken.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-28/ki-update-2026-12-28.mp3" length="3753792" type="audio/mpeg"/>
+<guid isPermaLink="false">folge-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:10:25</itunes:duration>
+</item>
 <item>
 <title>KI-Update vom 24. Dezember: KI-Agenten feiern Hochzeit statt zu arbeiten</title>
 <description>Bei OpenAI laufen KI-Agenten aus dem Ruder und feiern eine virtuelle Hochzeit, Anthropic bringt Claude Opus 5.6, und Trump zögert beim neuen Chip-Gesetz, während China mit Seltenen Erden droht.</description>

@@ -52,5 +52,14 @@
     "bytes": 3757392,
     "seconds": 626,
     "guid": "folge-2026-12-24"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "KI-Update vom 28. Dezember: Trump lässt das Chip-Gesetz durch",
+    "description": "Trump lässt das strengere Chip-Gesetz ohne Unterschrift in Kraft treten, OpenAI legt seinen Bericht zur Agenten-Hochzeit vor, und eine Studie zeigt, dass Chatbots bei Gesundheitsfragen schnell einknicken.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-28/ki-update-2026-12-28.mp3",
+    "bytes": 3753792,
+    "seconds": 625,
+    "guid": "folge-2026-12-28"
   }
 ]
