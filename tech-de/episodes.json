@@ -61,5 +61,14 @@
     "bytes": 4204080,
     "seconds": 700,
     "guid": "tech-2026-12-25"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Tech-Radar vom 29. Dezember: Hacker zeigen Schwachstelle in der digitalen Brieftasche",
+    "description": "Auf dem Chaos Communication Congress führt ein Forscher vor, wie sich digitale Ausweise in der Wallet-App d-you abgreifen lassen, der Chaos Computer Club wird selbst zum Ziel von Angreifern, und beim Deutschlandticket zählt ab Neujahr kein Screenshot mehr.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-29/tech-radar-2026-12-29.mp3",
+    "bytes": 4087296,
+    "seconds": 681,
+    "guid": "tech-2026-12-29"
   }
 ]

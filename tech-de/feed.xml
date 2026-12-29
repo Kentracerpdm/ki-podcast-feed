@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Mon, 28 Dec 2026 04:55:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 04:50:35 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 29. Dezember: Hacker zeigen Schwachstelle in der digitalen Brieftasche</title>
+<description>Auf dem Chaos Communication Congress führt ein Forscher vor, wie sich digitale Ausweise in der Wallet-App d-you abgreifen lassen, der Chaos Computer Club wird selbst zum Ziel von Angreifern, und beim Deutschlandticket zählt ab Neujahr kein Screenshot mehr.</description>
+<itunes:summary>Auf dem Chaos Communication Congress führt ein Forscher vor, wie sich digitale Ausweise in der Wallet-App d-you abgreifen lassen, der Chaos Computer Club wird selbst zum Ziel von Angreifern, und beim Deutschlandticket zählt ab Neujahr kein Screenshot mehr.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2026-12-29/tech-radar-2026-12-29.mp3" length="4087296" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:21</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 25. Dezember: Die digitale Brieftasche startet mit Vorbehalt</title>
 <description>Die staatliche Wallet-App d-you startet am zweiten Januar mit Auflagen vom Bundesamt für Sicherheit in der Informationstechnik, der Münchner Drohnenhersteller Quantum Systems ist jetzt elf Milliarden Dollar wert, und ab Neujahr kannst du dich überall in Deutschland online ummelden.</description>
