@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/cover.jpg</url><title>KI-Update zum Mitnehmen</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Tue, 29 Dec 2026 04:47:57 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:55:49 +0000</lastBuildDate>
+<item>
+<title>KI-Update vom 31. Dezember: Hacker klauen bei Google über Weihnachten</title>
+<description>Unbekannte stehlen über Weihnachten Code von zwei Gemini-Modellen, Anthropic stoppt eine heimliche Geräteprüfung in Claude Desktop, und die Chefs der großen KI-Firmen müssen im Februar vor den amerikanischen Kongress.</description>
+<itunes:summary>Unbekannte stehlen über Weihnachten Code von zwei Gemini-Modellen, Anthropic stoppt eine heimliche Geräteprüfung in Claude Desktop, und die Chefs der großen KI-Firmen müssen im Februar vor den amerikanischen Kongress.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-31/ki-update-2026-12-31.mp3" length="3678480" type="audio/mpeg"/>
+<guid isPermaLink="false">folge-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<itunes:duration>00:10:13</itunes:duration>
+</item>
 <item>
 <title>KI-Update vom 28. Dezember: Trump lässt das Chip-Gesetz durch</title>
 <description>Trump lässt das strengere Chip-Gesetz ohne Unterschrift in Kraft treten, OpenAI legt seinen Bericht zur Agenten-Hochzeit vor, und eine Studie zeigt, dass Chatbots bei Gesundheitsfragen schnell einknicken.</description>

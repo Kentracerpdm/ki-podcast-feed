@@ -61,5 +61,14 @@
     "bytes": 3753792,
     "seconds": 625,
     "guid": "folge-2026-12-28"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "KI-Update vom 31. Dezember: Hacker klauen bei Google über Weihnachten",
+    "description": "Unbekannte stehlen über Weihnachten Code von zwei Gemini-Modellen, Anthropic stoppt eine heimliche Geräteprüfung in Claude Desktop, und die Chefs der großen KI-Firmen müssen im Februar vor den amerikanischen Kongress.",
+    "url": "https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/folge-2026-12-31/ki-update-2026-12-31.mp3",
+    "bytes": 3678480,
+    "seconds": 613,
+    "guid": "folge-2026-12-31"
   }
 ]
