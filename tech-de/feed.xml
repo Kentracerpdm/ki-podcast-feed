@@ -12,7 +12,16 @@
 <image><url>https://raw.githubusercontent.com/Kentracerpdm/ki-podcast-feed/main/tech-de/cover.jpg</url><title>Tech-Radar Deutschland</title><link>https://github.com/Kentracerpdm/ki-podcast-feed</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Thu, 31 Dec 2026 04:55:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 04:58:21 +0000</lastBuildDate>
+<item>
+<title>Tech-Radar vom 1. Januar: Die digitale Brieftasche startet, eine Hamburger Bank kämpft mit Hackern</title>
+<description>Die Wallet-App d-you startet am zweiten Januar mit Altersnachweis an der Ladenkasse, aber ohne Kontoeröffnung, die Hanseatic Bank bestätigt einen Cyberangriff mit abgeflossenen Kundendaten, und ab sofort gibt es den elektronischen Medikationsplan in der Patientenakte.</description>
+<itunes:summary>Die Wallet-App d-you startet am zweiten Januar mit Altersnachweis an der Ladenkasse, aber ohne Kontoeröffnung, die Hanseatic Bank bestätigt einen Cyberangriff mit abgeflossenen Kundendaten, und ab sofort gibt es den elektronischen Medikationsplan in der Patientenakte.</itunes:summary>
+<enclosure url="https://github.com/Kentracerpdm/ki-podcast-feed/releases/download/tech-2027-01-01/tech-radar-2027-01-01.mp3" length="4277520" type="audio/mpeg"/>
+<guid isPermaLink="false">tech-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<itunes:duration>00:11:52</itunes:duration>
+</item>
 <item>
 <title>Tech-Radar vom 29. Dezember: Hacker zeigen Schwachstelle in der digitalen Brieftasche</title>
 <description>Auf dem Chaos Communication Congress führt ein Forscher vor, wie sich digitale Ausweise in der Wallet-App d-you abgreifen lassen, der Chaos Computer Club wird selbst zum Ziel von Angreifern, und beim Deutschlandticket zählt ab Neujahr kein Screenshot mehr.</description>
